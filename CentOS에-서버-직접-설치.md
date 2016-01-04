@@ -41,3 +41,8 @@ $ rbenv global 2.3.0
 $ echo "gem: --no-ri --no-rdoc" > ~/.gemrc
 ```
 
+# 필요한 라이브러리 설치 2
+
+```
+# yum install ImageMagick-devel
+```
