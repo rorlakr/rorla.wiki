@@ -1,3 +1,7 @@
+# nginx 설치
+
+[nginx centos 6.x에서 yum 패키지 설치 및 설정](http://blog.freezner.com/archives/556)
+
 # 유저 추가
 
 ```
