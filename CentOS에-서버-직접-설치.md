@@ -20,7 +20,8 @@ $ visudo
 ```
 
 `visudo` 실행후 오픈된 창에서 root 를 찾아서 동일하게 복사후 root를 rorlab으로 변경. rorlab 유저가 sudo 명령어 사용할 수 있게 된다.
-비밀번호 없이 sudo 하게 하려면 `rorlab  ALL = (ALL) NOPASSWD: ALL` 이런식으로 수정
+비밀번호 없이 sudo 하게 하려면 `rorlab  ALL = (ALL) NOPASSWD: ALL` 이런식으로 수정. `Default requiredtty` 부분도 주석처리. 이거 안하면 원격으로 sudo 실행 못함
+
 
 - [How To Add and Delete Users on Ubuntu 12.04 and CentOS 6](https://www.digitalocean.com/community/tutorials/how-to-add-and-delete-users-on-ubuntu-12-04-and-centos-6)
 
