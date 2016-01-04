@@ -25,5 +25,18 @@ $ echo 'eval "$(rbenv init -)"' >> ~/.bash_profile
 $ git clone https://github.com/rbenv/ruby-build.git ~/.rbenv/plugins/ruby-build
 $ rbenv install 2.3.0
 $ rbenv global 2.3.0
+$ echo "gem: --no-ri --no-rdoc" > ~/.gemrc
 ```
 
+# 필요 라이브러리 설치
+
+우선 다 설치하고 보자... CentOS 6 문서 많지도 않음
+
+```
+# yum install git-core zlib zlib-devel gcc-c++ patch readline readline-devel libyaml-devel libffi-devel openssl-devel make bzip2 autoconf automake libtool bison curl sqlite-devel
+# yum install epel-release
+# yum install nodejs
+# yum install mysql-devel
+```
+
+[Install Ruby on Rails on Ubuntu / CentOS / Fedora using rbenv](http://www.itzgeek.com/how-tos/linux/ubuntu-how-tos/install-ruby-on-rails-on-ubuntu-centos-fedora-using-rbenv.html)
