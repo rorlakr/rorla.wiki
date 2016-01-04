@@ -44,5 +44,5 @@ $ echo "gem: --no-ri --no-rdoc" > ~/.gemrc
 # 필요한 라이브러리 설치 2
 
 ```
-# yum install ImageMagick-devel
+# yum install ImageMagick-devel ttmkfdir
 ```
