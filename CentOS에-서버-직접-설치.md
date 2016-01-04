@@ -14,3 +14,16 @@ $ visudo
 비밀번호 없이 sudo 하게 하려면 `rorlab  ALL = (ALL) NOPASSWD: ALL` 이런식으로 수정
 
 - [How To Add and Delete Users on Ubuntu 12.04 and CentOS 6](https://www.digitalocean.com/community/tutorials/how-to-add-and-delete-users-on-ubuntu-12-04-and-centos-6)
+
+# ruby 버전 설치
+
+```
+$ git clone https://github.com/rbenv/rbenv.git ~/.rbenv
+$ cd ~/.rbenv && src/configure && make -C src
+$ echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bash_profile
+$ echo 'eval "$(rbenv init -)"' >> ~/.bash_profile
+$ git clone https://github.com/rbenv/ruby-build.git ~/.rbenv/plugins/ruby-build
+$ rbenv install 2.3.0
+$ rbenv global 2.3.0
+```
+
