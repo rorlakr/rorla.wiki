@@ -2,6 +2,15 @@
 
 [nginx centos 6.x에서 yum 패키지 설치 및 설정](http://blog.freezner.com/archives/556)
 
+```
+# mkdir /etc/nginx/sites-enabled
+# mkdir /etc/nginx/sites-available
+# ln -fs /etc/nginx/sites-available/default.conf /etc/nginx/sites-enabled/default
+# vi /etc/nginx/nginx.conf
+```
+
+http 블럭 제일 하단에 `include /etc/nginx/sites-enabled/*;` 추가
+
 # 유저 추가
 
 ```
